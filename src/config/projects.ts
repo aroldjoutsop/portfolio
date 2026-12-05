@@ -38,9 +38,13 @@ export const projectsConfig = {
       title: "NKWEL — E-commerce",
       description:
         "Application mobile e-commerce (Flutter) pour faire ses provisions du marché sans se déplacer : établissements, catégories, paiement sécurisé et livraison.",
-      href: "#",
+      href: "https://play.google.com/store/apps/details?id=com.nkwelbusiness.nkwel&hl=fr",
       imageUrl: "/assets/images/projects/nkwel-mobile-screens.png",
-      gallery: ["/assets/images/projects/nkwel.png"]
+      gallery: ["/assets/images/projects/nkwel.png"],
+      stores: {
+        appStore: "https://apps.apple.com/cm/app/nkwel/id6754893419",
+        playStore: "https://play.google.com/store/apps/details?id=com.nkwelbusiness.nkwel&hl=fr",
+      }
     },
     {
       title: "NKWEL — Web",
