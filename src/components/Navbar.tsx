@@ -72,7 +72,8 @@ export default function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 select-none font-display transition-colors duration-300 ${
-        scrolled ? 'bg-[#14532d]/95 backdrop-blur-md shadow-lg shadow-black/10' : 'bg-transparent'
+        // Transparent only over the home hero; solid on every other page (light page tops).
+        scrolled || pathname !== '/' ? 'bg-[#14532d]/95 backdrop-blur-md shadow-lg shadow-black/10' : 'bg-transparent'
       }`}
     >
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
@@ -106,7 +107,7 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="#contact"
+              href="/#contact"
               className="hidden sm:inline-flex items-center rounded-full border-2 border-white px-5 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_3px_0_0_#0a2914] transition-colors hover:bg-white hover:text-[#14532d]"
             >
               {t.header.contactBtn}
@@ -152,7 +153,7 @@ export default function Navbar() {
               <ThemeToggle />
             </div>
             <Link
-              href="#contact"
+              href="/#contact"
               onClick={() => setIsMenuOpen(false)}
               className="mt-1 inline-flex items-center justify-center rounded-full border-2 border-white bg-white px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] text-[#14532d] shadow-[0_3px_0_0_#0a2914]"
             >

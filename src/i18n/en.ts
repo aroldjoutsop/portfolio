@@ -34,7 +34,7 @@ export const en: Dictionary = {
     description: [
       "Software engineer and full-stack developer, I build web and mobile applications made to last — fast, robust and easy to use.",
       "I help startups, SMEs and project owners from the first mockup to production: React and Node.js on the web, Flutter on mobile, and careful automation (CI/CD, cloud & VPS) to ship fast without bad surprises. Open to remote work and freelance projects.",
-      "I also do SEO: I make businesses visible on Google and boost their online presence.",
+      "I also do SEO and GEO (Generative Engine Optimization): I make brands visible on Google and in the answers of AI engines such as ChatGPT, Gemini, Perplexity and Claude.",
     ],
     btnAbout: "About",
     btnPosts: "Read articles",
@@ -56,8 +56,8 @@ export const en: Dictionary = {
       { title: "Mobile development", items: ["iOS & Android apps with Flutter", "State management", "Mobile Money payments", "Push notifications", "App store publishing"] },
       { title: "Software architecture", items: ["REST API", "Microservices and modular monolith", "Clean Architecture", "Authentication (JWT / OAuth)", "Online payments"] },
       { title: "Cloud & DevOps", items: ["Continuous integration and delivery (CI/CD)", "Containerization with Docker", "Linux servers and VPS", "Cloud deployment", "Automation and workflows"] },
-      { title: "SEO & performance", items: ["Search engine optimization (SEO)", "Visibility on Google", "Core Web Vitals optimization", "Dashboards & analytics"] },
-      { title: "Product & applied AI", items: ["UI/UX design", "Daily AI use: research, coding and debugging", "AI integration (API)", "Code-driven animated videos with Remotion", "Scoping needs and clear quotes", "Support and maintenance after delivery"] },
+      { title: "SEO, GEO & performance", items: ["Search engine optimization (SEO)", "GEO: visibility in AI search engines (LLM)", "Structured data (Schema.org)", "Core Web Vitals optimization", "Dashboards & analytics"] },
+      { title: "Design, motion & AI", items: ["UI/UX design", "Motion design", "Poster design and production", "Code-driven animated videos with Remotion", "Daily AI use: research, coding and debugging", "AI integration (API)"] },
     ],
   },
   services: {
@@ -78,10 +78,10 @@ export const en: Dictionary = {
         points: ["Flutter (iOS & Android)", "Mobile Money payments", "App store publishing"],
       },
       {
-        title: "SEO & Visibility",
+        title: "SEO & GEO (AI visibility)",
         description:
-          "I make your business visible on Google and boost your online presence to attract more clients.",
-        points: ["Google ranking", "Performance & Core Web Vitals", "Visibility & growth"],
+          "I make your brand visible on Google and cited in AI engine answers (ChatGPT, Gemini, Perplexity): audit, content, structured data and tracking.",
+        points: ["Technical & editorial SEO audit", "GEO: presence in LLMs", "Schema.org & performance tracking"],
       },
       {
         title: "Deployment & Maintenance",
@@ -92,6 +92,7 @@ export const en: Dictionary = {
     ],
     ctaText: "Got a project in mind?",
     ctaButton: "Let's talk",
+    geoLink: "See my SEO & GEO offer",
   },
   process: {
     badge: "Method",
@@ -218,7 +219,13 @@ export const en: Dictionary = {
       error: "Oops, something went wrong. Try again or email me directly.",
     },
   },
+  whatsapp: {
+    label: "Contact me on WhatsApp",
+    message: "Hi Arol, I saw your portfolio and would like to talk with you.",
+    projectMessage: "Hi Arol, I have a project and would like to get started with you.",
+  },
   footer: {
+    copyright: "© 2026 Arol Djoutsop. All rights reserved.",
     signatureLabel: "Signature",
     headlinePre: "I turn ideas into",
     headlineGreen: "web & mobile",

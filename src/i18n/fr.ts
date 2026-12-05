@@ -34,7 +34,7 @@ export const fr = {
     description: [
       "Ingénieur logiciel et développeur full-stack, je conçois des applications web et mobiles pensées pour durer — rapides, robustes et simples à prendre en main.",
       "J'accompagne startups, PME et porteurs de projet de la première maquette jusqu'à la mise en production : React et Node.js côté web, Flutter sur mobile, et une automatisation soignée (CI/CD, cloud & VPS) pour livrer vite et sans mauvaise surprise. Ouvert au télétravail et aux missions freelance.",
-      "Je fais aussi du référencement (SEO) : je rends les entreprises visibles sur Google et booste leur présence en ligne.",
+      "Je fais aussi du SEO et du GEO (Generative Engine Optimization) : je rends les marques visibles sur Google et dans les réponses des moteurs d'IA comme ChatGPT, Gemini, Perplexity et Claude.",
     ],
     btnAbout: "À propos",
     btnPosts: "Voir les articles",
@@ -56,8 +56,8 @@ export const fr = {
       { title: "Développement mobile", items: ["Applications iOS & Android avec Flutter", "State management", "Paiement Mobile Money", "Notifications push", "Publication sur les stores"] },
       { title: "Architecture logicielle", items: ["REST API", "Microservices et monolithe modulaire", "Clean Architecture", "Authentification (JWT / OAuth)", "Paiement en ligne"] },
       { title: "Cloud & DevOps", items: ["Intégration et livraison continues (CI/CD)", "Conteneurisation avec Docker", "Serveurs Linux et VPS", "Déploiement cloud", "Automatisation et workflows"] },
-      { title: "SEO & performance", items: ["Référencement naturel (SEO)", "Visibilité sur Google", "Optimisation des Core Web Vitals", "Tableaux de bord & analytics"] },
-      { title: "Produit & IA appliquée", items: ["UI/UX design", "IA au quotidien : recherche, code et débogage", "Intégration d'IA (API)", "Vidéos animées en code avec Remotion", "Cadrage du besoin et devis clair", "Suivi et maintenance après livraison"] },
+      { title: "SEO, GEO & performance", items: ["Référencement naturel (SEO)", "GEO : visibilité dans les moteurs d'IA (LLM)", "Données structurées (Schema.org)", "Optimisation des Core Web Vitals", "Tableaux de bord & analytics"] },
+      { title: "Design, motion & IA", items: ["UI/UX design", "Motion design", "Conception et réalisation d'affiches", "Vidéos animées en code avec Remotion", "IA au quotidien : recherche, code et débogage", "Intégration d'IA (API)"] },
     ],
   },
   services: {
@@ -78,10 +78,10 @@ export const fr = {
         points: ["Flutter (iOS & Android)", "Paiement Mobile Money", "Publication sur les stores"],
       },
       {
-        title: "SEO & Visibilité",
+        title: "SEO & GEO (visibilité IA)",
         description:
-          "Je rends votre entreprise visible sur Google et booste votre présence en ligne pour attirer plus de clients.",
-        points: ["Référencement Google", "Performance & Core Web Vitals", "Visibilité & croissance"],
+          "Je rends votre marque visible sur Google et citée dans les réponses des moteurs d'IA (ChatGPT, Gemini, Perplexity) : audit, contenu, données structurées et suivi.",
+        points: ["Audit SEO technique & éditorial", "GEO : présence dans les LLM", "Schema.org & suivi des performances"],
       },
       {
         title: "Déploiement & Maintenance",
@@ -92,6 +92,7 @@ export const fr = {
     ],
     ctaText: "Un projet en tête ?",
     ctaButton: "Parlons-en",
+    geoLink: "Découvrir mon offre SEO & GEO",
   },
   process: {
     badge: "Méthode",
@@ -220,7 +221,13 @@ export const fr = {
       error: "Oups, une erreur est survenue. Réessaie ou écris-moi directement par email.",
     },
   },
+  whatsapp: {
+    label: "Me contacter sur WhatsApp",
+    message: "Bonjour Arol, j'ai vu votre portfolio et j'aimerais échanger avec vous.",
+    projectMessage: "Bonjour Arol, j'ai un projet et j'aimerais démarrer avec vous.",
+  },
   footer: {
+    copyright: "© 2026 Arol Djoutsop. Tous droits réservés.",
     signatureLabel: "Signature",
     headlinePre: "Je transforme des idées en applications",
     headlineGreen: "web & mobiles",

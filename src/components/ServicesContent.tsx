@@ -61,7 +61,16 @@ export default function ServicesContent() {
           ))}
         </div>
 
-        <Reveal delay={200} className="mt-14 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+        <div className="mt-10">
+          <Link
+            href="/seo-geo/"
+            className="inline-flex items-center gap-1 font-bold text-brand-green underline underline-offset-4"
+          >
+            {t.services.geoLink} →
+          </Link>
+        </div>
+
+        <Reveal delay={200} className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
           <span className="text-lg font-medium text-neutral-800 dark:text-neutral-200">
             {t.services.ctaText}
           </span>
