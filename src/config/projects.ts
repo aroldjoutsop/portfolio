@@ -31,28 +31,33 @@ export const projectsConfig = {
       description:
         "Plateforme de cours de langues (anglais, français, allemand, turc) avec des experts natifs — apps iOS/Android et version web, en architecture microservices.",
       href: "https://github.com/aroldjoutsop/E-SCHOOL-V2-LANGINGPAGE",
-      imageUrl: "/assets/images/projects/foliotsa-eschool.png"
+      imageUrl: "/assets/images/projects/folio-eschool-web.png",
+      gallery: ["/assets/images/projects/eschool-mobile.png"]
     },
     {
       title: "NKWEL — E-commerce",
       description:
         "Application mobile e-commerce (Flutter) pour faire ses provisions du marché sans se déplacer : établissements, catégories, paiement sécurisé et livraison.",
       href: "#",
-      imageUrl: "/assets/images/projects/nkwel.png"
+      imageUrl: "/assets/images/projects/nkwel-mobile-screens.png",
+      gallery: ["/assets/images/projects/nkwel.png"]
     },
     {
       title: "NKWEL — Web",
       description:
         "Version web de NKWEL : place de marché en ligne pour faire ses provisions sans se déplacer, avec paiement sécurisé et livraison.",
       href: "https://nkwel.com/",
-      imageUrl: "/assets/images/projects/nkwel-web.png"
+      imageUrl: "/assets/images/projects/nkwel-home.png",
+      // Extra screenshot shown as a small inset on the card.
+      gallery: ["/assets/images/projects/nkwel-web.png"]
     },
     {
       title: "Saah Auto — App auto",
       description:
         "Application mobile (Flutter) de vente de voitures pour le concessionnaire Saah (Groupe Dema Residence, Yaoundé) : annonces, recherche et mise en relation.",
       href: "https://github.com/aroldjoutsop/saah-auto",
-      imageUrl: "/assets/images/projects/saah-auto-mobile.png"
+      imageUrl: "/assets/images/projects/saah-auto-admin.png",
+      gallery: ["/assets/images/projects/saah-auto-mobile.png"]
     },
     {
       title: "NH Guide — Aide humanitaire",

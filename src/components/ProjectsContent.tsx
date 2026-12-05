@@ -30,14 +30,27 @@ export default function ProjectsContent() {
                 target="_blank"
                 className="group flex h-full flex-col rounded-xl border-2 border-[#0a2914] bg-white p-6 shadow-[0_6px_0_0_#0a2914] transition-transform hover:-translate-y-1 dark:border-neutral-600 dark:bg-neutral-900"
               >
-                <span className="block w-full overflow-hidden rounded-md border-2 border-[#0a2914]">
-                  <Image
-                    src={project.imageUrl}
-                    alt={t.projects.items[index]?.title ?? ''}
-                    width={800}
-                    height={450}
-                    className="aspect-[16/9] h-auto w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                  />
+                <span className="relative block w-full">
+                  <span className="block w-full overflow-hidden rounded-md border-2 border-[#0a2914]">
+                    <Image
+                      src={project.imageUrl}
+                      alt={t.projects.items[index]?.title ?? ''}
+                      width={800}
+                      height={450}
+                      className="aspect-[16/9] h-auto w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    />
+                  </span>
+                  {'gallery' in project && project.gallery[0] && (
+                    <span className="absolute -bottom-3 -right-3 block w-2/5 overflow-hidden rounded-md border-2 border-[#0a2914] bg-white shadow-[0_3px_0_0_#0a2914]">
+                      <Image
+                        src={project.gallery[0]}
+                        alt=""
+                        width={320}
+                        height={180}
+                        className="aspect-[16/9] h-auto w-full object-cover"
+                      />
+                    </span>
+                  )}
                 </span>
                 <span className="mt-5 flex items-center gap-2 text-xl font-medium text-neutral-900 group-hover:text-brand-green dark:text-white">
                   <span>{t.projects.items[index]?.title ?? ''}</span>
