@@ -14,6 +14,7 @@ export const clientsConfig: { items: Client[] } = {
     { name: "U.S. Government", short: "U.S. Government" },
     { name: "Folio Travel & Education Services", short: "Folio Travel" },
     { name: "Folio E-School", short: "Folio E-School" },
+    { name: "NKWEL", short: "NKWEL" },
     { name: "Saah Auto · Groupe Dema Residence", short: "Saah Auto" },
     { name: "Conops", short: "Conops" },
     { name: "Université Alassane Ouattara", short: "UAO" },

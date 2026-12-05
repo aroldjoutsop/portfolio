@@ -59,7 +59,7 @@ export const projectsConfig = {
       title: "Saah Auto — App auto",
       description:
         "Application mobile (Flutter) de vente de voitures pour le concessionnaire Saah (Groupe Dema Residence, Yaoundé) : annonces, recherche et mise en relation.",
-      href: "https://saah-admin.netlify.app/login",
+      href: "#",
       imageUrl: "/assets/images/projects/saah-auto-admin.png",
       gallery: ["/assets/images/projects/saah-auto-mobile.png"]
     },

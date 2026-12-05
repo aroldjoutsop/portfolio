@@ -49,17 +49,24 @@ export default function ProjectsContent() {
                     </span>
                   )}
                 </span>
-                <a
-                  href={project.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 flex items-center gap-2 text-xl font-medium text-neutral-900 after:absolute after:inset-0 after:rounded-xl group-hover:text-brand-green dark:text-white"
-                >
-                  <span>{t.projects.items[index]?.title ?? ''}</span>
-                  <svg className="h-4 w-4 flex-shrink-0 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M7 17L17 7M9 7h8v8" />
-                  </svg>
-                </a>
+                {project.href === '#' ? (
+                  // No public link (private/client app): title only, card not clickable.
+                  <span className="mt-5 block text-xl font-medium text-neutral-900 dark:text-white">
+                    {t.projects.items[index]?.title ?? ''}
+                  </span>
+                ) : (
+                  <a
+                    href={project.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 flex items-center gap-2 text-xl font-medium text-neutral-900 after:absolute after:inset-0 after:rounded-xl group-hover:text-brand-green dark:text-white"
+                  >
+                    <span>{t.projects.items[index]?.title ?? ''}</span>
+                    <svg className="h-4 w-4 flex-shrink-0 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </a>
+                )}
                 <span className="mt-2 block text-[0.95rem] leading-7 text-neutral-600 dark:text-neutral-400">
                   {t.projects.items[index]?.description ?? ''}
                 </span>
