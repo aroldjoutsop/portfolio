@@ -14,11 +14,10 @@ export default function WhatsAppButton() {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="group fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] rounded-full shadow-lg shadow-[#25D366]/30 hover:bg-[#128C7E] transition-all duration-300 hover:scale-110 animate-fade-up"
+      className="group fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] rounded-full border-2 border-[#0a2914] shadow-[0_4px_0_0_#0a2914] hover:bg-[#128C7E] transition-transform duration-200 hover:-translate-y-0.5 animate-fade-up"
       aria-label="Me contacter sur WhatsApp"
       title="Me contacter sur WhatsApp"
     >
-      <span className="absolute inset-0 rounded-full bg-[#25D366] opacity-60 animate-ping [animation-duration:2.5s] group-hover:opacity-0" aria-hidden="true" />
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24"

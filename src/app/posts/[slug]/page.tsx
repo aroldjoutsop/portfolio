@@ -2,6 +2,7 @@ import { promises as fs } from 'fs';
 import path from 'path';
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Link from 'next/link';
 import { postsConfig } from "@/config/posts";
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -96,16 +97,22 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}
       />
-      <div className="fixed inset-0 z-0">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:28px_48px] -z-10"></div>
-        <div className="absolute left-0 right-0 top-0 -z-10 m-auto h-[1200px] w-[1200px] rounded-full bg-neutral-400 opacity-10 blur-[100px]"></div>
-      </div>
-
       <Navbar />
 
       <main className="flex-grow">
-        <article className="relative z-20 w-[896px] mx-auto mt-32 mb-12">
-          <div className="prose dark:prose-invert max-w-none">
+        <header className="relative z-20 bg-[radial-gradient(ellipse_75%_65%_at_30%_45%,#2b8c4c_0%,#1f7a3d_40%,#14532d_100%)] pb-16 pt-36 font-display">
+          <div className="mx-auto max-w-3xl px-6">
+            <Link
+              href="/#posts"
+              className="inline-block -rotate-2 rounded-full border-2 border-[#0a2914] bg-white px-4 py-1.5 text-[0.7rem] font-extrabold uppercase tracking-[0.12em] text-[#0a2914] shadow-[0_3px_0_0_#0a2914]"
+            >
+              &larr; Articles
+            </Link>
+            <p className="mt-8 text-3xl font-medium tracking-tight text-white sm:text-4xl">{post.title}</p>
+          </div>
+        </header>
+        <article className="relative z-20 mx-auto mb-12 mt-12 max-w-3xl px-6">
+          <div className="prose max-w-none dark:prose-invert">
             <div dangerouslySetInnerHTML={{ __html: postHtml }} />
           </div>
         </article>

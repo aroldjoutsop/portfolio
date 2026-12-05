@@ -8,6 +8,8 @@ import ContactContent from '@/components/ContactContent';
 import StatsContent from '@/components/StatsContent';
 import ServicesContent from '@/components/ServicesContent';
 import ProcessContent from '@/components/ProcessContent';
+import SkillsContent from '@/components/SkillsContent';
+import ToolboxContent from '@/components/ToolboxContent';
 import FaqContent from '@/components/FaqContent';
 import FinalCta from '@/components/FinalCta';
 import TrustBand from '@/components/TrustBand';
@@ -16,12 +18,7 @@ import Reveal from '@/components/Reveal';
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen flex flex-col">
-      {/* Quadrillage orange/vert partout — fixe, discret */}
-      <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#f95d1720_1px,transparent_1px),linear-gradient(to_bottom,#1f7a3d20_1px,transparent_1px)] bg-[size:28px_48px]"></div>
-      </div>
-
+    <main className="relative min-h-screen flex flex-col bg-white dark:bg-neutral-950">
       <div className="relative z-10 flex-grow flex flex-col">
         <Navbar />
 
@@ -32,6 +29,25 @@ export default function Home() {
 
         {/* Preuve sociale — organisations réelles du parcours */}
         <TrustBand />
+
+        <section id="about" className="scroll-mt-20">
+          <Reveal>
+            <AboutContent />
+          </Reveal>
+        </section>
+
+        {/* Process — rassure sur la façon de travailler */}
+        <section id="process" className="scroll-mt-20">
+          <ProcessContent />
+        </section>
+
+        <section id="skills" className="scroll-mt-20">
+          <SkillsContent />
+        </section>
+
+        <section id="toolbox" className="scroll-mt-20">
+          <ToolboxContent />
+        </section>
 
         {/* Chiffres clés + outils de travail */}
         <StatsContent />
@@ -46,23 +62,12 @@ export default function Home() {
         {/* Témoignages — preuve sociale qualitative (masqué si aucune citation réelle) */}
         <TestimonialsContent />
 
-        {/* Process — rassure sur la façon de travailler */}
-        <section id="process" className="scroll-mt-20">
-          <ProcessContent />
-        </section>
-
         <section id="projects" className="scroll-mt-20">
           <ProjectsContent />
         </section>
 
         <section id="posts" className="scroll-mt-20">
           <PostsContent />
-        </section>
-
-        <section id="about" className="scroll-mt-20">
-          <Reveal>
-            <AboutContent />
-          </Reveal>
         </section>
 
         {/* FAQ — lève les objections avant le contact */}

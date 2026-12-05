@@ -4,98 +4,85 @@ import Link from "next/link";
 import Image from "next/image";
 import { useT } from '@/i18n/LanguageContext';
 
+// Neo-brutalist sticker look from the reference: white pill, dark border, hard offset shadow.
+const sticker =
+  'inline-flex items-center gap-2 rounded-full border-2 border-[#0a2914] bg-white px-4 py-1.5 text-sm font-bold text-[#0a2914] shadow-[3px_4px_0_0_#0a2914]';
+
 export default function HomeContent() {
   const t = useT();
   return (
-    <div className="flex-1 flex items-center pt-28 pb-16 lg:pt-32 lg:pb-12">
-      <div className="flex flex-col-reverse lg:flex-row items-center justify-between w-full max-w-6xl mx-auto px-6 lg:px-8 gap-10 lg:gap-16">
-        <div className="w-full lg:w-[52%] text-center lg:text-left">
-          <span className="animate-fade-up inline-flex items-center gap-2 mb-5 px-3 py-1.5 rounded-full border border-brand-green/30 bg-brand-green/5 text-xs font-semibold text-brand-green dark:text-brand-green-light">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-green opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-green" />
-            </span>
-            {t.hero.availability}
+    <div className="relative flex-1 flex items-center overflow-hidden font-display pt-32 pb-20 lg:pt-40 lg:pb-28">
+      {/* Single-hue backdrop with a soft lighter halo, like the reference */}
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_75%_65%_at_30%_45%,#2b8c4c_0%,#1f7a3d_40%,#14532d_100%)]" />
+
+      <div className="relative flex w-full max-w-6xl flex-col mx-auto px-5 sm:px-6 lg:block lg:px-8">
+        {/* Photo: black & white, no frame, fading into the background (below the text on mobile) */}
+        <div className="relative order-last mt-14 h-[22rem] sm:h-[28rem] lg:order-none lg:mt-0 lg:absolute lg:right-0 lg:top-12 lg:h-[560px] lg:w-[460px]">
+          <div className="absolute inset-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_75%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent,black_35%)]">
+            <Image
+              src="/assets/images/about/arol-hero.jpg"
+              alt="Arol Djoutsop"
+              fill
+              sizes="(max-width: 1024px) 100vw, 460px"
+              className="object-cover object-[center_70%] grayscale lg:object-bottom lg:scale-[1.45] lg:origin-[55%_90%]"
+              priority
+            />
+          </div>
+          <span className={`${sticker} absolute -rotate-[8deg] left-4 top-[30%] lg:-left-16`}>
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 15a4 4 0 004 4h9a5 5 0 001-9.9 6 6 0 00-11.3-2A4.5 4.5 0 003 15z" />
+            </svg>
+            {t.hero.chipCloud}
           </span>
-          <h1 className="animate-fade-up text-4xl font-bold tracking-tight text-neutral-900 dark:text-white sm:text-5xl lg:text-6xl">
-            {t.hero.greeting}{' '}
-            <span className="text-brand-green dark:text-brand-green-light">Arol</span>
-            <span className="text-brand-500">Djoutsop</span>
+          <span className={`${sticker} absolute rotate-[4deg] left-10 top-[58%] lg:-left-24`}>
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+            {t.hero.chipAI}
+          </span>
+        </div>
+
+        <div className="relative z-10 max-w-[620px]">
+          <span className={`${sticker} -rotate-3`}>
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            {t.hero.locationBadge}
+          </span>
+
+          <p className="mt-8 text-base font-medium leading-relaxed text-white/85 sm:mt-10 sm:text-lg">{t.hero.intro}</p>
+
+          <h1 className="mt-6 text-[2.15rem] font-medium leading-[1.2] tracking-tight text-white sm:text-5xl lg:text-[3.3rem]">
+            {t.hero.iAm} Arol Djoutsop.
+            <br />
+            {t.hero.taglineBefore}{' '}
+            <span className="inline-block rounded-lg border-2 border-[#0a2914] bg-[#b6ecc6] px-3 text-[#0a2914] shadow-[0_4px_0_0_#0a2914]">
+              {t.hero.taglineHighlight}
+            </span>{' '}
+            {t.hero.taglineAfter}
           </h1>
-          <p className="animate-fade-up mt-2 text-base font-medium text-neutral-500 dark:text-neutral-400" style={{ animationDelay: '90ms' }}>
-            <span className="text-neutral-400 dark:text-neutral-500">{t.hero.realNameLabel} </span>
-            {t.hero.realName}
-          </p>
+          <p className="mt-4 text-2xl font-medium tracking-tight text-white sm:text-3xl">{t.hero.taglineSub}</p>
+
           {t.hero.description.map((paragraph, index) => (
-            <p
-              key={index}
-              className="animate-fade-up mt-4 text-lg leading-7 text-neutral-600 dark:text-neutral-400"
-              style={{ animationDelay: `${180 + index * 110}ms` }}
-            >
+            <p key={index} className="mt-5 text-base leading-7 text-white/80 sm:text-lg">
               {paragraph}
             </p>
           ))}
-          <div className="animate-fade-up flex flex-row flex-wrap justify-center lg:justify-start gap-4 mt-8" style={{ animationDelay: '430ms' }}>
+
+          <div className="mt-9 flex flex-wrap gap-4">
             <Link
               href="#about"
-              className="shine group inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-white bg-brand-500 rounded-lg shadow-lg shadow-brand-500/30 hover:bg-brand-600 transition-all duration-300 hover:scale-105 cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-full border-2 border-white bg-white px-6 py-2.5 text-xs font-bold uppercase tracking-[0.08em] text-[#0a2914] shadow-[0_3px_0_0_#0a2914] transition-transform hover:-translate-y-0.5"
             >
               {t.hero.btnAbout}
-              <svg
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2.5}
-                  d="M13 7l5 5m0 0l-5 5m5-5H6"
-                />
-              </svg>
             </Link>
-
             <Link
               href="#posts"
-              className="group inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-brand-green bg-white border border-brand-green/40 rounded-lg hover:bg-brand-green/5 hover:border-brand-green dark:bg-neutral-900 dark:text-brand-green-light dark:border-brand-green-light/40 dark:hover:bg-brand-green-light/10 transition-all duration-300 hover:scale-105 cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-full border-2 border-white px-6 py-2.5 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_3px_0_0_#0a2914] transition-transform hover:-translate-y-0.5"
             >
               {t.hero.btnPosts}
-              <svg
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2.5}
-                  d="M13 7l5 5m0 0l-5 5m5-5H6"
-                />
-              </svg>
             </Link>
-          </div>
-        </div>
-
-        <div className="relative w-full lg:w-[45%] flex items-center justify-center">
-          {/* Hexagonal photo with a brand gradient border */}
-          <div className="animate-fade-up relative w-[260px] h-[300px] sm:w-[320px] sm:h-[368px] lg:w-[380px] lg:h-[438px]" style={{ animationDelay: '250ms' }}>
-            {/* Soft rotating brand halo behind the photo */}
-            <div className="absolute -inset-8 -z-10 rounded-full opacity-50 blur-2xl animate-spin-slow bg-[conic-gradient(from_0deg,#f95d17,#1f7a3d,#ff5a1f,#f95d17)]" />
-            <div className="animate-float relative w-full h-full">
-              <div className="absolute inset-0 bg-gradient-to-br from-brand-500 to-brand-green [clip-path:polygon(50%_0%,100%_25%,100%_75%,50%_100%,0%_75%,0%_25%)]" />
-              <div className="absolute inset-[6px] overflow-hidden [clip-path:polygon(50%_0%,100%_25%,100%_75%,50%_100%,0%_75%,0%_25%)]">
-                <Image
-                  src="/assets/images/about/arol-hero.jpg"
-                  alt="Arol Djoutsop"
-                  fill
-                  sizes="(max-width: 768px) 80vw, 380px"
-                  className="object-cover object-center"
-                  priority
-                />
-              </div>
-            </div>
           </div>
         </div>
       </div>

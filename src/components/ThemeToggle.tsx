@@ -17,7 +17,7 @@ export default function ThemeToggle() {
   }
 
   const buttonClass =
-    'inline-flex items-center justify-center w-9 h-9 rounded-lg text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 hover:text-brand-500 transition-colors'
+    'inline-flex items-center justify-center w-9 h-9 rounded-full text-white/80 hover:bg-white/10 hover:text-white transition-colors'
 
   if (!mounted) {
     return <div className="w-9 h-9" aria-hidden />

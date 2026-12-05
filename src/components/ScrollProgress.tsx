@@ -27,7 +27,7 @@ export default function ScrollProgress() {
   return (
     <div className="fixed inset-x-0 top-0 z-[60] h-1 pointer-events-none">
       <div
-        className="scroll-progress h-full w-full bg-gradient-to-r from-brand-green via-brand-500 to-brand-glow"
+        className="scroll-progress h-full w-full bg-[#b6ecc6]"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

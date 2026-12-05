@@ -17,19 +17,12 @@ export const aboutConfig = {
       label: "CI/CD · Cloud · VPS",
     },
   ],
-  skills: [
-    "React",
-    "Next.js",
-    "Node.js",
-    "TypeScript",
-    "JavaScript",
-    "Flutter",
-    "Tailwind CSS",
-    "Docker",
-    "CI/CD",
-    "Git",
-    "Linux / VPS",
-    "REST API"
+  // Produits réels et en ligne, affichés en puces cliquables dans « À propos ».
+  products: [
+    { name: "NKWEL", href: "https://nkwel.com/" },
+    { name: "VotezPCO", href: "https://votezpco.foliotsa.net/" },
+    { name: "Bal UAO", href: "https://vote-uao.netlify.app/" },
+    { name: "Foliotsa", href: "https://foliotsa.net/" },
   ],
   experience: {
     title: "Parcours",

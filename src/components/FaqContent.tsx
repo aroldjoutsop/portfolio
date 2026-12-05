@@ -19,52 +19,55 @@ export default function FaqContent() {
   };
 
   return (
-    <div className="relative z-20 max-w-3xl mx-auto px-7 py-16 lg:px-8 lg:py-24">
+    <div className="bg-white dark:bg-neutral-950">
+    <div className="relative z-20 font-display py-20 lg:py-24">
+    <div className="mx-auto max-w-4xl px-6 lg:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <Reveal className="text-center max-w-2xl mx-auto">
-        <span className="inline-block text-[0.7rem] font-semibold uppercase tracking-[0.3em] text-brand-500">
+      <Reveal>
+        <span className="inline-block -rotate-2 rounded-full border-2 border-[#0a2914] bg-white px-4 py-1.5 text-[0.7rem] font-extrabold uppercase tracking-[0.12em] text-[#0a2914] shadow-[0_3px_0_0_#0a2914]">
           FAQ
         </span>
-        <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">
+        <h2 className="mt-6 text-4xl font-medium sm:text-5xl tracking-tight text-neutral-900 dark:text-white">
           {t.faq.title}
         </h2>
-        <p className="mt-4 text-neutral-600 dark:text-neutral-400 leading-7">
+        <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-600 dark:text-neutral-400">
           {t.faq.description}
         </p>
       </Reveal>
 
-      <div className="mt-12 space-y-3">
+      <div className="mt-12 border-t border-neutral-200 dark:border-neutral-800">
         {t.faq.items.map((item, index) => {
           const isOpen = open === index;
           return (
             <Reveal key={index} delay={index * 70}>
               <div
-                className={`rounded-2xl border transition-colors duration-300 ${
-                  isOpen
-                    ? 'border-brand-500/60 bg-white/80 dark:bg-neutral-900/80'
-                    : 'border-neutral-200 dark:border-neutral-800 bg-white/50 dark:bg-neutral-900/50 hover:border-brand-500/40'
-                }`}
+                className="border-b border-neutral-200 dark:border-neutral-800"
               >
                 <button
                   type="button"
                   onClick={() => setOpen(isOpen ? null : index)}
                   aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                  className="flex w-full items-center justify-between gap-4 py-5 text-left"
                 >
-                  <span className="text-base font-semibold text-neutral-900 dark:text-white">
+                  <span className="text-xl font-medium text-neutral-900 dark:text-white">
                     {item.q}
                   </span>
-                  <svg
-                    className={`w-5 h-5 flex-shrink-0 text-brand-500 transition-transform duration-300 ${isOpen ? 'rotate-45' : ''}`}
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
+                  <span
+                    className={`flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full border-2 border-[#0a2914] text-[#0a2914] transition-colors ${isOpen ? 'bg-[#dcf5e4]' : 'bg-white'}`}
                   >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 5v14M5 12h14" />
-                  </svg>
+                    <svg
+                      className={`h-4 w-4 transition-transform duration-300 ${isOpen ? 'rotate-45' : ''}`}
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 5v14M5 12h14" />
+                    </svg>
+                  </span>
                 </button>
                 <div
                   className={`grid transition-all duration-300 ease-out ${
@@ -72,7 +75,7 @@ export default function FaqContent() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-5 pb-5 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
+                    <p className="pb-6 pr-12 text-[0.95rem] leading-7 text-neutral-600 dark:text-neutral-400">
                       {item.a}
                     </p>
                   </div>
@@ -82,6 +85,8 @@ export default function FaqContent() {
           );
         })}
       </div>
+    </div>
+    </div>
     </div>
   );
 }
