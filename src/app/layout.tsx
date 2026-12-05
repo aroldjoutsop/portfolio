@@ -64,14 +64,14 @@ export const metadata: Metadata = {
     description:
       "Software Engineer et développeur full-stack web & mobile (React, Node.js, Flutter). Découvre mes projets et contacte-moi.",
     locale: 'fr_FR',
-    images: [{ url: '/assets/images/og.png', width: 1200, height: 630, alt: 'Arol Djoutsop — Développeur Full-Stack' }],
+    images: [{ url: '/assets/images/og-djoutsop.png', width: 1200, height: 630, alt: 'Arol Djoutsop — Développeur Full-Stack' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Arol Djoutsop — Software Engineer & Full-Stack Developer',
     description:
       "Software Engineer & développeur full-stack web & mobile (React, Node.js, Flutter).",
-    images: ['/assets/images/og.png'],
+    images: ['/assets/images/og-djoutsop.png'],
   },
   icons: {
     icon: '/assets/images/favicon.png',
@@ -151,7 +151,7 @@ const jsonLd = {
       '@id': SERVICE_ID,
       name: 'Arol Djoutsop — SEO, GEO & développement web/mobile',
       url: `${SITE_URL}/seo-geo/`,
-      image: `${SITE_URL}/assets/images/og.png`,
+      image: `${SITE_URL}/assets/images/og-djoutsop.png`,
       founder: { '@id': PERSON_ID },
       address: { '@type': 'PostalAddress', addressLocality: 'Yaoundé', addressCountry: 'CM' },
       areaServed: ['Cameroun', 'Afrique', 'Europe', 'Worldwide'],

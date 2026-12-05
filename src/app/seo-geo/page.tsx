@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: 'Consultant SEO & GEO — Arol Djoutsop',
     description:
       "Rendre votre marque visible sur Google et citée dans les réponses des moteurs d'IA.",
-    images: [{ url: '/assets/images/og.png', width: 1200, height: 630 }],
+    images: [{ url: '/assets/images/og-djoutsop.png', width: 1200, height: 630 }],
   },
 };
 
