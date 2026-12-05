@@ -13,6 +13,14 @@ export const projectsConfig = {
       imageUrl: "/assets/images/projects/postora.png"
     },
     {
+      title: "Cinezeph — Streaming",
+      description:
+        "Plateforme de streaming de films et séries : catalogue par catégories, bandes-annonces, reprise de la lecture, liste personnelle et direct.",
+      href: "https://cinezeph.vercel.app/",
+      imageUrl: "/assets/images/projects/cinezeph-home.png",
+      gallery: ["/assets/images/projects/cinezeph-detail.png"]
+    },
+    {
       title: "VotezPCO — Vote en ligne",
       description:
         "Système de vote en ligne transparent et sécurisé pour les élections du PCO, réalisé avec le comité d'étudiants de l'Université Alassane Ouattara (Côte d'Ivoire).",

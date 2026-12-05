@@ -20,7 +20,7 @@
 
 ## Projets représentatifs
 
-- [Projets](https://www.aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux).
+- [Projets](https://www.aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux), Cinezeph (plateforme de streaming de films et séries, https://cinezeph.vercel.app/).
 
 ## Contact
 

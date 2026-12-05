@@ -134,6 +134,7 @@ export const en: Dictionary = {
       "A selection of projects I've worked on — from online voting systems to e-learning platforms, e-commerce mobile apps and government projects.",
     items: [
       { title: "Postora — Social media SaaS", description: "Social media management SaaS for community & social managers: multi-network publishing (Instagram, TikTok, LinkedIn, X…), analytics, AI recommendations and growth strategies." },
+      { title: "Cinezeph — Streaming", description: "Movie and TV streaming platform, in active development: category-based catalogue, auto-playing trailers, continue watching, personal watchlist and live channels." },
       { title: "VotezPCO — Online voting", description: "Transparent and secure online voting system for the PCO elections, built with the student committee of Université Alassane Ouattara (Ivory Coast)." },
       { title: "Bal UAO — Online voting", description: "Voting platform for the King & Queen of the Ball election at Université Alassane Ouattara: Mobile Money payment, secure voting and live results." },
       { title: "Folio E-School", description: "Language-learning platform (English, French, German, Turkish) with native experts — iOS/Android apps and a web version, on a microservices architecture." },
