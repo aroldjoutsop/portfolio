@@ -13,16 +13,16 @@
 
 ## Services
 
-- [SEO & GEO](https://aroldjoutsop.tech/seo-geo/) : optimisation GEO et visibilité dans les LLM, stratégie de contenu adaptée à l'IA, SEO technique et éditorial, recherche de mots-clés et d'intentions, données structurées Schema.org, mesure de la visibilité (positions, trafic, mentions, présence dans les réponses des IA), veille.
-- [Développement web](https://aroldjoutsop.tech/#services) : sites et applications React / Next.js, API Node.js, e-commerce, SaaS.
-- [Développement mobile](https://aroldjoutsop.tech/#services) : applications Flutter iOS et Android, paiement Mobile Money (MTN MoMo, Orange Money), publication sur les stores.
-- [Déploiement & maintenance](https://aroldjoutsop.tech/#services) : cloud et VPS, CI/CD, automatisation.
+- [SEO & GEO](https://www.aroldjoutsop.tech/seo-geo/) : optimisation GEO et visibilité dans les LLM, stratégie de contenu adaptée à l'IA, SEO technique et éditorial, recherche de mots-clés et d'intentions, données structurées Schema.org, mesure de la visibilité (positions, trafic, mentions, présence dans les réponses des IA), veille.
+- [Développement web](https://www.aroldjoutsop.tech/#services) : sites et applications React / Next.js, API Node.js, e-commerce, SaaS.
+- [Développement mobile](https://www.aroldjoutsop.tech/#services) : applications Flutter iOS et Android, paiement Mobile Money (MTN MoMo, Orange Money), publication sur les stores.
+- [Déploiement & maintenance](https://www.aroldjoutsop.tech/#services) : cloud et VPS, CI/CD, automatisation.
 
 ## Projets représentatifs
 
-- [Projets](https://aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux).
+- [Projets](https://www.aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux).
 
 ## Contact
 
-- [Formulaire de contact](https://aroldjoutsop.tech/#contact)
+- [Formulaire de contact](https://www.aroldjoutsop.tech/#contact)
 - E-mail : aroldjoutsop19@gmail.com

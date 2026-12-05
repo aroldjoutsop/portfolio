@@ -18,4 +18,4 @@ User-agent: meta-externalagent
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://aroldjoutsop.tech/sitemap.xml
+Sitemap: https://www.aroldjoutsop.tech/sitemap.xml

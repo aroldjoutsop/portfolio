@@ -1,7 +1,7 @@
 // Source unique de l'offre SEO & GEO : utilisée par la page /seo-geo/,
 // le JSON-LD (OfferCatalog) et llms.txt. Modifier ici, pas ailleurs.
 
-export const SITE_URL = 'https://aroldjoutsop.tech';
+export const SITE_URL = 'https://www.aroldjoutsop.tech';
 export const PERSON_ID = `${SITE_URL}/#person`;
 export const SERVICE_ID = `${SITE_URL}/#seo-geo`;
 
