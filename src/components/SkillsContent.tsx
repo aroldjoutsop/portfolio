@@ -25,7 +25,7 @@ const icons: { main: LucideIcon; small: [LucideIcon, LucideIcon, LucideIcon] }[]
 export default function SkillsContent() {
   const t = useT();
   return (
-    <div className="relative z-20 bg-neutral-50 py-20 font-display dark:bg-neutral-900 lg:py-24">
+    <div className="relative z-20 bg-white py-20 font-display dark:bg-neutral-950 lg:py-24">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <Reveal>
           <span className="inline-block -rotate-2 rounded-full border-2 border-[#0a2914] bg-white px-4 py-1.5 text-[0.7rem] font-extrabold uppercase tracking-[0.12em] text-[#0a2914] shadow-[0_3px_0_0_#0a2914]">

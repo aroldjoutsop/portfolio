@@ -26,9 +26,10 @@ export default function ProcessContent() {
 
         <div>
           {/* Hand-drawn squiggle, as in the reference */}
-          <svg className="h-10 w-full text-[#0a2914] dark:text-neutral-300" viewBox="0 0 600 40" fill="none" preserveAspectRatio="none" aria-hidden="true">
+          {/* Signature: a single-stroke cursive "A" flowing into a long line */}
+          <svg className="h-14 w-full text-[#0a2914] dark:text-neutral-300" viewBox="0 0 560 60" fill="none" preserveAspectRatio="xMinYMid meet" aria-hidden="true">
             <path
-              d="M4 26 C 18 6, 34 6, 38 22 S 52 40, 60 22 S 70 2, 74 18 S 82 36, 96 28 C 140 6, 190 34, 250 24 C 330 12, 420 20, 596 18"
+              d="M6 52 C 16 40, 26 14, 34 7 C 38 3, 41 9, 43 19 C 46 33, 50 45, 57 51 C 60 53, 54 41, 42 35 C 32 31, 19 32, 16 37 C 13 42, 32 42, 64 37 C 130 28, 210 35, 290 33 C 390 31, 470 32, 556 31"
               stroke="currentColor"
               strokeWidth="2.5"
               strokeLinecap="round"

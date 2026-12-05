@@ -7,7 +7,7 @@ import { useT } from '@/i18n/LanguageContext';
 export default function ToolboxContent() {
   const t = useT();
   return (
-    <div className="relative z-20 bg-white py-20 font-display dark:bg-neutral-950 lg:py-24">
+    <div className="relative z-20 bg-neutral-50 py-20 font-display dark:bg-neutral-900 lg:py-24">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <Reveal>
           <h2 className="text-4xl font-medium sm:text-5xl tracking-tight text-neutral-900 dark:text-white">{t.toolbox.title}</h2>

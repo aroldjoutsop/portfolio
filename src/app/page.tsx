@@ -27,18 +27,25 @@ export default function Home() {
           <HomeContent />
         </section>
 
-        {/* Preuve sociale — organisations réelles du parcours */}
+        {/* Ordered by importance for a portfolio: proof of work, offer, profile, reassurance, contact. */}
         <TrustBand />
+
+        <section id="projects" className="scroll-mt-20">
+          <ProjectsContent />
+        </section>
+
+        <StatsContent />
+
+        <section id="services" className="scroll-mt-20">
+          <Reveal>
+            <ServicesContent />
+          </Reveal>
+        </section>
 
         <section id="about" className="scroll-mt-20">
           <Reveal>
             <AboutContent />
           </Reveal>
-        </section>
-
-        {/* Process — rassure sur la façon de travailler */}
-        <section id="process" className="scroll-mt-20">
-          <ProcessContent />
         </section>
 
         <section id="skills" className="scroll-mt-20">
@@ -49,30 +56,19 @@ export default function Home() {
           <ToolboxContent />
         </section>
 
-        {/* Chiffres clés + outils de travail */}
-        <StatsContent />
-
-        {/* Services — offre freelance claire */}
-        <section id="services" className="scroll-mt-20">
-          <Reveal>
-            <ServicesContent />
-          </Reveal>
+        <section id="process" className="scroll-mt-20">
+          <ProcessContent />
         </section>
 
-        {/* Témoignages — preuve sociale qualitative (masqué si aucune citation réelle) */}
+        {/* Masqué tant qu'aucune citation réelle n'est fournie */}
         <TestimonialsContent />
 
-        <section id="projects" className="scroll-mt-20">
-          <ProjectsContent />
+        <section id="faq" className="scroll-mt-20">
+          <FaqContent />
         </section>
 
         <section id="posts" className="scroll-mt-20">
           <PostsContent />
-        </section>
-
-        {/* FAQ — lève les objections avant le contact */}
-        <section id="faq" className="scroll-mt-20">
-          <FaqContent />
         </section>
 
         {/* Appel à l'action final — pousse au contact */}

@@ -8,7 +8,7 @@ export default function AboutContent() {
   const t = useT();
   return (
     <>
-    <section className="relative z-20 w-full bg-white dark:bg-neutral-950 py-20 sm:py-24">
+    <section className="relative z-20 w-full bg-neutral-50 dark:bg-neutral-900 py-20 sm:py-24">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[340px_1fr] lg:gap-16 lg:px-8">
         {/* Polaroid-style photo card: dark border, hard offset shadow */}
         <div className="mx-auto w-full max-w-[340px] self-start rounded-xl border-2 border-[#0a2914] bg-white p-3 pb-12 shadow-[0_6px_0_0_#0a2914] lg:mt-16">
@@ -68,7 +68,7 @@ export default function AboutContent() {
       </div>
     </section>
 
-    <section className="relative z-20 w-full bg-white font-display py-20 dark:bg-neutral-950 lg:py-24">
+    <section className="relative z-20 w-full bg-neutral-50 font-display pt-0 pb-20 dark:bg-neutral-900 lg:pb-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-12 px-6 md:flex-row md:gap-16 lg:px-8">
         <div className="min-w-0 flex-1">
           <h2 className="text-3xl font-medium tracking-tight text-neutral-900 dark:text-white">

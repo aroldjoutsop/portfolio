@@ -14,24 +14,24 @@ export const globalConfig = {
         id: "home"
       },
       {
-        title: "Services",
-        href: "/#services",
-        id: "services"
-      },
-      {
         title: "Projets",
         href: "/#projects",
         id: "projects"
       },
       {
-        title: "Articles",
-        href: "/#posts",
-        id: "posts"
+        title: "Services",
+        href: "/#services",
+        id: "services"
       },
       {
         title: "À propos",
         href: "/#about",
         id: "about"
+      },
+      {
+        title: "Articles",
+        href: "/#posts",
+        id: "posts"
       },
       {
         title: "Contact",
