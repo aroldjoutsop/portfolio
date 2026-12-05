@@ -6,7 +6,7 @@ import {
   Boxes, Server, Database, ShieldCheck,
   Cloud, GitBranch, Container, Terminal,
   Gauge, Search, LineChart,
-  Sparkles, Palette, Bot, Wrench,
+  Lightbulb, Palette, Bot, Wrench,
   type LucideIcon,
 } from 'lucide-react';
 import Reveal from './Reveal';
@@ -19,7 +19,7 @@ const icons: { main: LucideIcon; small: [LucideIcon, LucideIcon, LucideIcon] }[]
   { main: Boxes, small: [Server, Database, ShieldCheck] },
   { main: Cloud, small: [GitBranch, Container, Terminal] },
   { main: Gauge, small: [Search, LineChart, Zap] },
-  { main: Sparkles, small: [Palette, Bot, Wrench] },
+  { main: Lightbulb, small: [Palette, Bot, Wrench] },
 ];
 
 export default function SkillsContent() {

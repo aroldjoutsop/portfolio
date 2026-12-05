@@ -16,17 +16,11 @@ export default function ProcessContent() {
             {t.process.title}
           </h2>
           <p className="mt-8 text-lg leading-8 text-neutral-600 dark:text-neutral-400">{t.process.description}</p>
-          <p className="mt-10 flex gap-2 border-l-4 border-brand-green pl-4 text-[0.95rem] leading-7 text-neutral-800 dark:text-neutral-200">
-            <svg className="mt-1.5 h-4 w-4 flex-shrink-0 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-            </svg>
-            <span>{t.process.note}</span>
+          <p className="mt-10 border-l-4 border-brand-green pl-4 text-[0.95rem] leading-7 text-neutral-800 dark:text-neutral-200">
+            {t.process.note}
           </p>
-          <p className="mt-6 flex gap-2 border-l-4 border-brand-green pl-4 text-[0.95rem] leading-7 text-neutral-800 dark:text-neutral-200">
-            <svg className="mt-1.5 h-4 w-4 flex-shrink-0 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-            </svg>
-            <span>{t.process.aiNote}</span>
+          <p className="mt-6 border-l-4 border-brand-green pl-4 text-[0.95rem] leading-7 text-neutral-800 dark:text-neutral-200">
+            {t.process.aiNote}
           </p>
         </Reveal>
 
