@@ -22,6 +22,7 @@ export const fr = {
     description: "Retours de clients et partenaires avec qui j'ai travaillé.",
   },
   hero: {
+    photoAlt: "Portrait d'Arol Djoutsop, ingénieur logiciel à Yaoundé",
     locationBadge: "Cameroun · Web, mobile et cloud",
     intro: "Arol Sorelle DJOUTSOP (Arol Dejesus) — ingénieur logiciel et développeur full-stack au Cameroun",
     iAm: "Je suis",
@@ -60,6 +61,13 @@ export const fr = {
       { title: "Design, motion & IA", items: ["UI/UX design", "Motion design", "Conception et réalisation d'affiches", "Vidéos animées en code avec Remotion", "IA au quotidien : recherche, code et débogage", "Intégration d'IA (API)"] },
     ],
   },
+  visuals: {
+    badge: "Créations",
+    title: "Mes créations visuelles",
+    description: "Spots publicitaires, vidéos animées et affiches que j'ai réalisés, notamment pour NKWEL, MUA-TUM et l'événement RE.CONNECT 2027.",
+    videosTitle: "Spots et vidéos",
+    postersTitle: "Affiches et visuels",
+  },
   services: {
     title: "Ce que je peux faire pour vous",
     description:
@@ -89,6 +97,12 @@ export const fr = {
           "Mise en production fiable et suivi dans la durée : votre produit reste stable, rapide et à jour.",
         points: ["Cloud & VPS", "CI/CD & automatisation", "Suivi & support"],
       },
+      {
+        title: "Vidéo & création visuelle",
+        description:
+          "Des images qui font connaître votre marque : spots publicitaires, vidéos animées et visuels prêts à publier.",
+        points: ["Spots publicitaires", "Vidéos animées avec Remotion", "Affiches & visuels pour les réseaux"],
+      },
     ],
     ctaText: "Un projet en tête ?",
     ctaButton: "Parlons-en",
@@ -112,6 +126,7 @@ export const fr = {
     title: "Questions fréquentes",
     description: "Tout ce que vous voulez savoir avant de me contacter.",
     items: [
+      { q: "Qui est Arol Djoutsop ?", a: "Arol Djoutsop (Arol Sorelle Djoutsop, aussi connu sous le nom Arol Dejesus) est un ingénieur logiciel et développeur full-stack web et mobile basé à Yaoundé, au Cameroun. Diplômé en génie logiciel de l'IAI-Cameroun, co-fondateur de FOLIO DISTICARET, il a travaillé sur NKWEL, Saah Auto, Folio E-School et des plateformes de vote en ligne pour l'Université Alassane Ouattara. Entrepreneur tech et consultant SEO & GEO, il réalise aussi des spots publicitaires, des vidéos animées avec Remotion et des visuels graphiques, et utilise l'IA au quotidien." },
       { q: "Combien coûte un projet ?", a: "Chaque projet est unique. Après un premier échange gratuit, je vous envoie un devis clair et détaillé, adapté à votre budget et à vos objectifs." },
       { q: "En combien de temps livrez-vous ?", a: "Un site vitrine prend généralement de quelques jours à deux semaines ; une application sur mesure, quelques semaines. Je vous donne un délai précis dès le devis." },
       { q: "Travaillez-vous à distance ?", a: "Oui, je travaille en télétravail avec des clients partout dans le monde. Les échanges se font par visio, WhatsApp ou email, selon votre préférence." },
@@ -129,16 +144,16 @@ export const fr = {
     guarantees: ["Devis gratuit", "Réponse sous 24h", "Code source livré", "Sans engagement"],
   },
   projects: {
+    showAll: "Voir tous les projets",
     title: "Mes projets",
     description:
       "Une sélection de projets sur lesquels j'ai travaillé — du système de vote en ligne à la plateforme e-learning, en passant par des applications mobiles e-commerce et des projets institutionnels.",
     items: [
       { title: "Postora — SaaS social media", description: "SaaS de gestion des réseaux sociaux pour community & social managers : publication multi-réseaux (Instagram, TikTok, LinkedIn, X…), analytics, recommandations IA et stratégies de croissance." },
+      { title: "AD Guardrails — Plugin Claude Code", description: "Plugin public pour Claude Code que j'ai conçu : il applique automatiquement des règles de sécurité, d'architecture et de performance à chaque session, avec un audit avant chaque git push." },
       { title: "Cinezeph — Streaming", description: "Plateforme de streaming de films et séries, en cours de développement : catalogue par catégories, bandes-annonces en lecture automatique, reprise de la lecture, liste personnelle et chaînes en direct." },
       { title: "RE.CONNECT2027 — Événement", description: "Site de l'événement RE.CONNECT2027 organisé par NKWEL SARL : 4 jours d'ateliers, de rencontres B2B et de networking au Jardin du Musée National de Yaoundé (24–27 février 2027), avec programme, intervenants et inscription." },
       { title: "MUA-TUM — Livraison de colis", description: "Site de MUA-TUM, service de livraison de colis en ville qui relie clients, commerçants et livreurs : deux applications, une pour les clients et une pour les livreurs professionnels." },
-      { title: "The ARCHV Project — Maquette", description: "Maquette de boutique de mode (sacs, souliers, vêtements et accessoires) : collections par marques, panier et mise en scène éditoriale animée." },
-      { title: "Centre Médical Sainte Bernadette — Maquette", description: "Maquette du site d'un centre médical de Yaoundé ouvert 24h/24 : services médicaux, prise de rendez-vous, visite virtuelle 3D, conseils santé et soins à domicile." },
       { title: "VotezPCO — Vote en ligne", description: "Système de vote en ligne transparent et sécurisé pour les élections du PCO, réalisé avec le comité d'étudiants de l'Université Alassane Ouattara (Côte d'Ivoire)." },
       { title: "Bal UAO — Vote en ligne", description: "Plateforme de vote pour l'élection du Roi & de la Reine du Bal de l'Université Alassane Ouattara : paiement Mobile Money, vote sécurisé et résultats en direct." },
       { title: "Folio E-School", description: "Plateforme de cours de langues (anglais, français, allemand, turc) avec des experts natifs — apps iOS/Android et version web, en architecture microservices." },
@@ -149,12 +164,17 @@ export const fr = {
       { title: "Sayes Performance", description: "Plateforme de gestion pour une salle de sport dédiée à l'entraînement de sportifs professionnels (football, etc.), en collaboration avec des partenaires turcs." },
       { title: "Foliotsa — Travel & Education", description: "Site de l'agence Folio Travel & Education Services, qui accompagne les étudiants africains pour leurs études à l'étranger." },
       { title: "Folio Disticaret Limited", description: "Site vitrine d'une entreprise du secteur agricole (matériel et tracteurs)." },
+      { title: "The ARCHV Project — Maquette", description: "Maquette de boutique de mode (sacs, souliers, vêtements et accessoires) : collections par marques, panier et mise en scène éditoriale animée." },
+      { title: "Centre Médical Sainte Bernadette — Maquette", description: "Maquette du site d'un centre médical de Yaoundé ouvert 24h/24 : services médicaux, prise de rendez-vous, visite virtuelle 3D, conseils santé et soins à domicile." },
     ],
   },
   articles: {
-    title: "Articles & veille",
+    title: "Le blog d'Arol Djoutsop",
+    description: "Je tiens un blog sur les sites, les applications, le Mobile Money, le SEO et l'IA : des articles concrets, sans jargon.",
+    allPosts: "Tous les articles du blog",
+    readsTitle: "Mes lectures",
     disclaimer:
-      "Une sélection de ressources qui m'inspirent et que je recommande. Ces articles ne sont pas rédigés par moi — ce sont des liens externes.",
+      "Des ressources externes que je recommande ; elles ne sont pas rédigées par moi.",
     readMore: "Lire l'article",
     items: [
       { topic: "React", title: "React Stack Patterns (2026)", description: "Les patterns et l'architecture React modernes : Server Components, mémoïsation, rendu concurrent et bonnes pratiques d'état." },

@@ -22,6 +22,7 @@ export const en: Dictionary = {
     description: "Feedback from clients and partners I've worked with.",
   },
   hero: {
+    photoAlt: "Portrait of Arol Djoutsop, software engineer in Yaoundé",
     locationBadge: "Cameroon · Web, mobile and cloud",
     intro: "Arol Sorelle DJOUTSOP (Arol Dejesus) — software engineer and full-stack developer in Cameroon",
     iAm: "I'm",
@@ -60,6 +61,13 @@ export const en: Dictionary = {
       { title: "Design, motion & AI", items: ["UI/UX design", "Motion design", "Poster design and production", "Code-driven animated videos with Remotion", "Daily AI use: research, coding and debugging", "AI integration (API)"] },
     ],
   },
+  visuals: {
+    badge: "Creations",
+    title: "My visual work",
+    description: "Advertising spots, animated videos and posters I made, notably for NKWEL, MUA-TUM and the RE.CONNECT 2027 event.",
+    videosTitle: "Spots and videos",
+    postersTitle: "Posters and visuals",
+  },
   services: {
     title: "What I can do for you",
     description:
@@ -89,6 +97,12 @@ export const en: Dictionary = {
           "Reliable go-live and long-term care: your product stays stable, fast and up to date.",
         points: ["Cloud & VPS", "CI/CD & automation", "Monitoring & support"],
       },
+      {
+        title: "Video & visual design",
+        description:
+          "Visuals that get your brand noticed: ad spots, animated videos and ready-to-publish graphics.",
+        points: ["Advertising spots", "Animated videos with Remotion", "Posters & social media visuals"],
+      },
     ],
     ctaText: "Got a project in mind?",
     ctaButton: "Let's talk",
@@ -112,6 +126,7 @@ export const en: Dictionary = {
     title: "Frequently asked questions",
     description: "Everything you want to know before reaching out.",
     items: [
+      { q: "Who is Arol Djoutsop?", a: "Arol Djoutsop (Arol Sorelle Djoutsop, also known as Arol Dejesus) is a software engineer and full-stack web and mobile developer based in Yaoundé, Cameroon. He holds a software engineering degree from IAI-Cameroon, co-founded FOLIO DISTICARET, and has worked on NKWEL, Saah Auto, Folio E-School and online voting platforms for Alassane Ouattara University. A tech entrepreneur and SEO & GEO consultant, he also produces advertising spots, animated videos with Remotion and graphic visuals, and uses AI daily." },
       { q: "How much does a project cost?", a: "Every project is unique. After a free first chat, I send you a clear, detailed quote tailored to your budget and goals." },
       { q: "How long does delivery take?", a: "A showcase website usually takes a few days to two weeks; a custom app, a few weeks. I give you a precise timeline in the quote." },
       { q: "Do you work remotely?", a: "Yes, I work remotely with clients all over the world. We talk over video call, WhatsApp or email, whatever suits you." },
@@ -129,16 +144,16 @@ export const en: Dictionary = {
     guarantees: ["Free quote", "Reply within 24h", "Source code delivered", "No commitment"],
   },
   projects: {
+    showAll: "See all projects",
     title: "My projects",
     description:
       "A selection of projects I've worked on — from online voting systems to e-learning platforms, e-commerce mobile apps and government projects.",
     items: [
       { title: "Postora — Social media SaaS", description: "Social media management SaaS for community & social managers: multi-network publishing (Instagram, TikTok, LinkedIn, X…), analytics, AI recommendations and growth strategies." },
+      { title: "AD Guardrails — Claude Code plugin", description: "Public Claude Code plugin I built: it automatically applies security, architecture and performance rules in every session, with an audit before each git push." },
       { title: "Cinezeph — Streaming", description: "Movie and TV streaming platform, in active development: category-based catalogue, auto-playing trailers, continue watching, personal watchlist and live channels." },
       { title: "RE.CONNECT2027 — Event", description: "Website for RE.CONNECT2027, organised by NKWEL SARL: 4 days of workshops, B2B meetings and networking at the National Museum Garden in Yaoundé (February 24–27, 2027), with programme, speakers and registration." },
       { title: "MUA-TUM — Parcel delivery", description: "Website for MUA-TUM, an urban parcel delivery service connecting customers, merchants and couriers: two apps, one for customers and one for professional couriers." },
-      { title: "The ARCHV Project — Mockup", description: "Fashion store mockup (bags, shoes, clothing and accessories): brand collections, cart and animated editorial presentation." },
-      { title: "Sainte Bernadette Medical Centre — Mockup", description: "Website mockup for a 24/7 medical centre in Yaoundé: medical services, appointment booking, 3D virtual tour, health tips and home care." },
       { title: "VotezPCO — Online voting", description: "Transparent and secure online voting system for the PCO elections, built with the student committee of Université Alassane Ouattara (Ivory Coast)." },
       { title: "Bal UAO — Online voting", description: "Voting platform for the King & Queen of the Ball election at Université Alassane Ouattara: Mobile Money payment, secure voting and live results." },
       { title: "Folio E-School", description: "Language-learning platform (English, French, German, Turkish) with native experts — iOS/Android apps and a web version, on a microservices architecture." },
@@ -149,12 +164,17 @@ export const en: Dictionary = {
       { title: "Sayes Performance", description: "Management platform for a gym dedicated to training professional athletes (football, etc.), in collaboration with Turkish partners." },
       { title: "Foliotsa — Travel & Education", description: "Website for Folio Travel & Education Services, an agency guiding African students for their studies abroad." },
       { title: "Folio Disticaret Limited", description: "Showcase website for a company in the agricultural sector (equipment and tractors)." },
+      { title: "The ARCHV Project — Mockup", description: "Fashion store mockup (bags, shoes, clothing and accessories): brand collections, cart and animated editorial presentation." },
+      { title: "Sainte Bernadette Medical Centre — Mockup", description: "Website mockup for a 24/7 medical centre in Yaoundé: medical services, appointment booking, 3D virtual tour, health tips and home care." },
     ],
   },
   articles: {
-    title: "Articles & reads",
+    title: "Arol Djoutsop's blog",
+    description: "I write a blog about websites, apps, Mobile Money, SEO and AI: practical, jargon-free articles (in French).",
+    allPosts: "All blog articles",
+    readsTitle: "What I read",
     disclaimer:
-      "A selection of resources that inspire me and that I recommend. These articles are not written by me — they are external links.",
+      "External resources I recommend; I did not write them.",
     readMore: "Read article",
     items: [
       { topic: "React", title: "React Stack Patterns (2026)", description: "Modern React patterns and architecture: Server Components, memoization, concurrent rendering and state best practices." },

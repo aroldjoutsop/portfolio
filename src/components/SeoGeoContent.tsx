@@ -2,18 +2,15 @@
 
 import Link from 'next/link';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { localePath } from '@/i18n/locale';
 import {
+  SEO_GEO_UPDATED,
   seoGeoServices,
   seoGeoServicesEn,
   seoGeoFaq,
   seoGeoFaqEn,
   seoGeoPageText,
 } from '@/config/seo-geo';
-
-// Rendu côté serveur en français (langue par défaut), donc lisible sans
-// JavaScript par Google et les robots d'IA ; bascule en anglais côté client.
-
-const UPDATED = '2026-11-06';
 
 export default function SeoGeoContent() {
   const { lang } = useLanguage();
@@ -26,7 +23,7 @@ export default function SeoGeoContent() {
   return (
     <article className="relative z-10 mx-auto w-full max-w-3xl px-4 pt-28 pb-20 text-neutral-800 dark:text-neutral-200">
       <nav aria-label="Breadcrumb" className="text-sm text-neutral-500">
-        <Link href="/" className="hover:underline">{txt.breadcrumbHome}</Link> / <span>{txt.breadcrumbPage}</span>
+        <Link href={localePath(lang, '/')} className="hover:underline">{txt.breadcrumbHome}</Link> / <span>{txt.breadcrumbPage}</span>
       </nav>
 
       <header className="mt-6">
@@ -38,7 +35,7 @@ export default function SeoGeoContent() {
         </p>
         <p className="mt-3 text-sm text-neutral-500">
           {txt.byline}
-          <time dateTime={UPDATED}>{txt.updated}</time>
+          <time dateTime={SEO_GEO_UPDATED}>{txt.updated}</time>
         </p>
       </header>
 
@@ -98,7 +95,7 @@ export default function SeoGeoContent() {
         <h2 className="text-xl font-semibold text-neutral-900 dark:text-white">{txt.ctaTitle}</h2>
         <p className="mt-2 text-neutral-600 dark:text-neutral-400">{txt.ctaBody}</p>
         <Link
-          href="/#contact"
+          href={localePath(lang, '/#contact')}
           className="mt-5 inline-flex items-center rounded-lg bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-600"
         >
           {txt.ctaButton}

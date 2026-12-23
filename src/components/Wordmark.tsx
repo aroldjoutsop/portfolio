@@ -1,4 +1,8 @@
+'use client';
+
 import Link from 'next/link';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { localePath } from '@/i18n/locale';
 
 interface WordmarkProps {
   className?: string;
@@ -11,14 +15,17 @@ interface WordmarkProps {
  * "Arol" in brand green, "Djoutsop" in brand orange, echoing the AD hexagon logo.
  */
 export default function Wordmark({ className = '', transparent = false }: WordmarkProps) {
+  const { lang } = useLanguage();
   return (
     <Link
-      href="/"
+      href={localePath(lang, '/')}
       className={`group relative z-30 inline-flex items-center gap-2 font-semibold whitespace-nowrap select-none ${className}`}
     >
       <img
-        src="/assets/images/favicon-512.png"
-        alt="Arol Djoutsop logo"
+        src="/assets/images/logo-132.webp"
+        alt=""
+        width={44}
+        height={44}
         className={`object-contain group-hover:-rotate-12 group-hover:scale-[1.1] ease-in-out duration-300 ${
           transparent ? 'w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white p-1 shadow-[0_3px_0_0_#0a2914]' : 'w-8 h-8 rounded-md'
         }`}

@@ -2,10 +2,11 @@
 
 import { articlesConfig } from "@/config/articles";
 import Reveal from "./Reveal";
-import { useT } from "@/i18n/LanguageContext";
+import { BLOG_URL, blogPosts } from "@/config/blog";
+import { useLanguage } from "@/i18n/LanguageContext";
 
 export default function PostsContent() {
-  const t = useT();
+  const { lang, t } = useLanguage();
   return (
     <section className="bg-neutral-50 dark:bg-neutral-900">
     <div className="relative z-20 font-display py-20 lg:py-24">
@@ -18,53 +19,61 @@ export default function PostsContent() {
           {t.articles.title}
         </h2>
 
-        {/* Mention : sélection externe, pas mes articles */}
-        <div className="mt-6 flex max-w-2xl gap-2 border-l-4 border-brand-green pl-4 text-[0.95rem] leading-7 text-neutral-700 dark:text-neutral-300">
-          <span>{t.articles.disclaimer}</span>
-        </div>
+        <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+          {t.articles.description}
+        </p>
       </Reveal>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
-        {articlesConfig.items.map((article, index) => (
-          <Reveal key={article.url} delay={index * 80} className="h-full">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        {blogPosts.map((post, index) => (
+          <Reveal key={post.path} delay={(index % 3) * 80} className="h-full">
             <a
-              href={article.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`${BLOG_URL}${post.path}`}
+              hrefLang="fr"
               className="group flex h-full flex-col rounded-xl border-2 border-[#0a2914] bg-white p-6 shadow-[0_6px_0_0_#0a2914] transition-transform hover:-translate-y-1 dark:bg-neutral-900 dark:border-neutral-600"
             >
-              <div className="relative aspect-[16/9] overflow-hidden rounded-md border-2 border-[#0a2914]">
-                <img
-                  src={article.image}
-                  alt={t.articles.items[index]?.title ?? ''}
-                  loading="lazy"
-                  className="w-full h-full object-cover "
-                />
-                <span className="absolute left-3 top-3 rounded-full border-2 border-[#0a2914] bg-white px-2.5 py-0.5 text-[0.7rem] font-bold text-[#0a2914]">
-                  {article.source}
-                </span>
-              </div>
-
-              <div className="flex flex-1 flex-col pt-5">
-                <span className="text-xs font-bold uppercase tracking-[0.08em] text-brand-green dark:text-[#b6ecc6]">
-                  {t.articles.items[index]?.topic ?? ''}
-                </span>
-                <h3 className="mt-1.5 text-xl font-medium text-neutral-900 dark:text-white">
-                  {t.articles.items[index]?.title ?? ''}
-                </h3>
-                <p className="mt-2 text-[0.95rem] leading-7 text-neutral-600 dark:text-neutral-400 flex-1">
-                  {t.articles.items[index]?.description ?? ''}
-                </p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-green dark:text-[#b6ecc6]">
-                  {t.articles.readMore}
-                  <svg className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H8m9 0v9" />
-                  </svg>
-                </span>
-              </div>
+              <span className="text-xs font-bold uppercase tracking-[0.08em] text-brand-green dark:text-[#b6ecc6]">
+                {post[lang].topic}
+              </span>
+              <h3 lang="fr" className="mt-2 text-xl font-medium text-neutral-900 dark:text-white">
+                {post.title}
+              </h3>
+              <p className="mt-2 flex-1 text-[0.95rem] leading-7 text-neutral-600 dark:text-neutral-400">
+                {post[lang].description}
+              </p>
+              <span className="mt-4 text-sm font-bold text-brand-green dark:text-[#b6ecc6]">{t.articles.readMore}</span>
             </a>
           </Reveal>
         ))}
+      </div>
+
+      <a
+        href={BLOG_URL}
+        hrefLang="fr"
+        className="mx-auto mt-12 flex w-fit items-center rounded-full border-2 border-[#0a2914] bg-brand-green px-6 py-3 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_3px_0_0_#0a2914] transition-transform hover:-translate-y-0.5"
+      >
+        {t.articles.allPosts}
+      </a>
+
+      {/* Sélection externe : ce ne sont pas mes articles */}
+      <div className="mt-16 border-t border-neutral-200 pt-8 dark:border-neutral-800">
+        <h3 className="text-xl font-medium text-neutral-900 dark:text-white">{t.articles.readsTitle}</h3>
+        <p className="mt-2 text-[0.95rem] leading-7 text-neutral-600 dark:text-neutral-400">{t.articles.disclaimer}</p>
+        <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
+          {articlesConfig.items.map((article, index) => (
+            <li key={article.url}>
+              <a
+                href={article.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block py-2.5 text-[0.95rem] text-neutral-900 underline-offset-4 hover:underline dark:text-white"
+              >
+                {t.articles.items[index]?.title}
+                <span className="text-neutral-500 dark:text-neutral-400"> · {article.source}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
     </div>

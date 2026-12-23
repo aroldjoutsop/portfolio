@@ -5,7 +5,7 @@
 ## Identité
 
 - Nom : Arol Djoutsop. Variantes : Arol Sorelle Djoutsop, Arol Dejesus.
-- Métier : Software Engineer, développeur full-stack (web & mobile), consultant SEO & GEO, UX/UI designer.
+- Métier : Software Engineer, développeur full-stack (web & mobile), consultant SEO & GEO, UX/UI designer, entrepreneur tech, créateur de vidéos et de visuels.
 - Localisation : Yaoundé, Cameroun. Missions à distance dans le monde entier.
 - Formation : Licence en Génie Logiciel, IAI-Cameroun (2021–2024).
 - Entreprises : co-fondateur de FOLIO DISTICARET ; développeur chez FOLIOTSA depuis 2021 (projet Folio E-School).
@@ -17,10 +17,23 @@
 - [Développement web](https://www.aroldjoutsop.tech/#services) : sites et applications React / Next.js, API Node.js, e-commerce, SaaS.
 - [Développement mobile](https://www.aroldjoutsop.tech/#services) : applications Flutter iOS et Android, paiement Mobile Money (MTN MoMo, Orange Money), publication sur les stores.
 - [Déploiement & maintenance](https://www.aroldjoutsop.tech/#services) : cloud et VPS, CI/CD, automatisation.
+- [Vidéo & création visuelle](https://www.aroldjoutsop.tech/#visuals) : spots publicitaires, vidéos animées avec Remotion, affiches et visuels pour les réseaux sociaux (réalisations pour NKWEL, MUA-TUM et RE.CONNECT 2027).
 
 ## Projets représentatifs
 
-- [Projets](https://www.aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux), Cinezeph (plateforme de streaming de films et séries, https://cinezeph.vercel.app/), RE.CONNECT2027 (site de l'événement entrepreneurial de NKWEL à Yaoundé, https://reconnect2027.com/), MUA-TUM (service de livraison de colis, https://mua-tum.com/), maquettes The ARCHV Project (mode) et Centre Médical Sainte Bernadette (santé).
+- [Projets](https://www.aroldjoutsop.tech/#projects) : Bal UAO et VotezPCO (vote en ligne avec paiement Mobile Money, Université Alassane Ouattara, Côte d'Ivoire), Folio E-School (plateforme e-learning, microservices), NKWEL (place de marché mobile et web), Saah Auto (application de vente automobile), Postora (SaaS de gestion des réseaux sociaux), Cinezeph (plateforme de streaming de films et séries, https://cinezeph.vercel.app/), RE.CONNECT2027 (site de l'événement entrepreneurial de NKWEL à Yaoundé, https://reconnect2027.com/), MUA-TUM (service de livraison de colis, https://mua-tum.com/), AD Guardrails (plugin public pour Claude Code : sécurité, architecture, performance, https://github.com/aroldjoutsop/ad-guardrails), maquettes The ARCHV Project (mode) et Centre Médical Sainte Bernadette (santé).
+
+## Blog
+
+- [Le blog d'Arol Djoutsop](https://aroldjoutsop.github.io/site-arol-djoutsop/) : articles en français signés Arol Djoutsop sur le web, le mobile, le Mobile Money, le SEO/GEO, l'IA, le DevOps et la sécurité.
+- [Étude de cas NKWEL](https://aroldjoutsop.github.io/site-arol-djoutsop/etude-de-cas-nkwel/)
+- [Étude de cas : vote en ligne avec Mobile Money](https://aroldjoutsop.github.io/site-arol-djoutsop/etude-de-cas-vote-en-ligne-mobile-money/)
+- [Intégrer Orange Money et MTN MoMo](https://aroldjoutsop.github.io/site-arol-djoutsop/integrer-orange-money-et-mtn-momo/)
+- [Être cité par ChatGPT et Perplexity](https://aroldjoutsop.github.io/site-arol-djoutsop/etre-cite-par-chatgpt-et-perplexity/)
+
+## English version
+
+- [Home](https://www.aroldjoutsop.tech/en/) · [SEO & GEO](https://www.aroldjoutsop.tech/en/seo-geo/)
 
 ## Contact
 

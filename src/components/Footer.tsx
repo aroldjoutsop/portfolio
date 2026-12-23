@@ -4,13 +4,15 @@ import Link from 'next/link';
 import Wordmark from './Wordmark';
 import { globalConfig } from '@/config/global';
 import { contactConfig } from '@/config/contact';
-import { useT } from '@/i18n/LanguageContext';
+import { BLOG_URL } from '@/config/blog';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { localePath } from '@/i18n/locale';
 
 const iconBox =
   'flex h-9 w-9 items-center justify-center rounded-full border-2 border-white/80 text-white transition-colors group-hover:bg-white group-hover:text-[#14532d]';
 
 export default function Footer() {
-  const t = useT();
+  const { lang, t } = useLanguage();
   const social = globalConfig.footer.social;
   const navLabel: Record<string, string> = {
     home: t.nav.home,
@@ -27,7 +29,7 @@ export default function Footer() {
         {/* Signature band */}
         <div className="grid gap-8 md:grid-cols-3">
           <div className="md:col-span-2">
-            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/60">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/75">
               {t.footer.signatureLabel}
             </span>
             <h2 className="mt-2 text-xl font-medium leading-tight tracking-tight text-white sm:text-2xl lg:text-3xl">
@@ -41,7 +43,7 @@ export default function Footer() {
           </div>
 
           <div className="md:pl-6">
-            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/60">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/75">
               {t.footer.contactLabel}
             </span>
             <div className="mt-4 flex flex-col gap-3 text-sm">
@@ -83,26 +85,36 @@ export default function Footer() {
 
           {/* Explorer */}
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/60">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/75">
               {t.footer.explorerLabel}
             </span>
             <ul className="mt-4 flex flex-col gap-3 text-sm">
               {globalConfig.navigation.items.map((item) => (
                 <li key={item.href}>
                   <Link
-                    href={item.href}
+                    href={localePath(lang, item.href)}
                     className="text-white/80 hover:text-white hover:translate-x-1 inline-block transition-all duration-200"
                   >
                     {navLabel[item.id]}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href={localePath(lang, '/seo-geo/')} className="text-white/80 hover:text-white hover:translate-x-1 inline-block transition-all duration-200">
+                  SEO &amp; GEO
+                </Link>
+              </li>
+              <li>
+                <a href={BLOG_URL} className="text-white/80 hover:text-white hover:translate-x-1 inline-block transition-all duration-200">
+                  Blog
+                </a>
+              </li>
             </ul>
           </div>
 
           {/* Suivre */}
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/60">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-white/75">
               {t.footer.followLabel}
             </span>
             <ul className="mt-4 flex flex-col gap-3 text-sm">
@@ -141,7 +153,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom line */}
-        <div className="mt-10 pt-5 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/60">
+        <div className="mt-10 pt-5 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/75">
           <p>{t.footer.copyright}</p>
           <p>{t.footer.builtWith}</p>
         </div>

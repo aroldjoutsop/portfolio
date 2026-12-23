@@ -1,54 +1,18 @@
 'use client';
 
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useContext, type ReactNode } from 'react';
 import { fr, type Dictionary } from './fr';
 import { en } from './en';
-
-export type Lang = 'fr' | 'en';
+import type { Lang } from './locale';
 
 const dictionaries: Record<Lang, Dictionary> = { fr, en };
 
-interface LanguageContextValue {
-  lang: Lang;
-  setLang: (lang: Lang) => void;
-  t: Dictionary;
-}
+const LanguageContext = createContext<{ lang: Lang; t: Dictionary }>({ lang: 'fr', t: fr });
 
-const LanguageContext = createContext<LanguageContextValue>({
-  lang: 'fr',
-  setLang: () => {},
-  t: fr,
-});
-
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>('fr');
-
-  // Charge la langue enregistrée (ou celle du navigateur) après le montage
-  useEffect(() => {
-    const saved = (typeof window !== 'undefined'
-      ? localStorage.getItem('lang')
-      : null) as Lang | null;
-    if (saved === 'fr' || saved === 'en') {
-      setLangState(saved);
-    } else if (typeof navigator !== 'undefined' && navigator.language.startsWith('en')) {
-      setLangState('en');
-    }
-  }, []);
-
-  const setLang = (next: Lang) => {
-    setLangState(next);
-    if (typeof window !== 'undefined') {
-      localStorage.setItem('lang', next);
-      document.documentElement.lang = next;
-    }
-  };
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
-
+/** La langue vient de l'adresse (/ ou /en/), pour que chaque version soit indexable. */
+export function LanguageProvider({ lang, children }: { lang: Lang; children: ReactNode }) {
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t: dictionaries[lang] }}>
+    <LanguageContext.Provider value={{ lang, t: dictionaries[lang] }}>
       {children}
     </LanguageContext.Provider>
   );

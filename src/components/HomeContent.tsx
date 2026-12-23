@@ -20,8 +20,8 @@ export default function HomeContent() {
         <div className="relative order-last mt-14 h-[22rem] sm:h-[28rem] lg:order-none lg:mt-0 lg:absolute lg:right-0 lg:top-12 lg:h-[560px] lg:w-[460px]">
           <div className="absolute inset-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_75%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent,black_35%)]">
             <Image
-              src="/assets/images/about/arol-hero.jpg"
-              alt="Arol Djoutsop"
+              src="/assets/images/about/arol-hero.webp"
+              alt={t.hero.photoAlt}
               fill
               sizes="(max-width: 1024px) 100vw, 460px"
               className="object-cover object-[center_70%] grayscale lg:object-bottom lg:scale-[1.45] lg:origin-[55%_90%]"

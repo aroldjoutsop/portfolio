@@ -2,7 +2,8 @@
 
 import Link from 'next/link';
 import Reveal from './Reveal';
-import { useT } from '@/i18n/LanguageContext';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { localePath } from '@/i18n/locale';
 
 // Une icône par service, dans l'ordre des items du dictionnaire.
 const icons = [
@@ -14,10 +15,12 @@ const icons = [
   <path key="seo" strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z" />,
   // Deploy
   <path key="deploy" strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M4 17l6-6-6-6m8 14h8" />,
+  // Video & visuals
+  <path key="video" strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M15 10l5-3v10l-5-3M5 6h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2z" />,
 ];
 
 export default function ServicesContent() {
-  const t = useT();
+  const { lang, t } = useLanguage();
   return (
     <section className="relative z-20 font-display bg-white py-20 dark:bg-neutral-950 lg:py-24">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
@@ -33,9 +36,9 @@ export default function ServicesContent() {
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
           {t.services.items.map((service, index) => (
-            <Reveal key={index} delay={index * 100} variant="scale" className="h-full">
+            <Reveal key={index} delay={index * 100} variant="scale" className={`h-full ${index < 3 ? 'lg:col-span-2' : 'lg:col-span-3'} ${index === 4 ? 'sm:col-span-2' : ''}`}>
               <div className="flex h-full flex-col rounded-xl border-2 border-[#0a2914] bg-white p-6 shadow-[0_6px_0_0_#0a2914] transition-transform hover:-translate-y-1 dark:border-neutral-600 dark:bg-neutral-900">
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#0a2914] bg-[#dcf5e4] text-[#0a2914]">
                   <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -63,7 +66,7 @@ export default function ServicesContent() {
 
         <div className="mt-10">
           <Link
-            href="/seo-geo/"
+            href={localePath(lang, '/seo-geo/')}
             className="inline-flex items-center gap-1 font-bold text-brand-green underline underline-offset-4"
           >
             {t.services.geoLink} →

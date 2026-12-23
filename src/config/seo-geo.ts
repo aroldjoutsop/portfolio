@@ -4,6 +4,7 @@
 export const SITE_URL = 'https://www.aroldjoutsop.tech';
 export const PERSON_ID = `${SITE_URL}/#person`;
 export const SERVICE_ID = `${SITE_URL}/#seo-geo`;
+export const SEO_GEO_UPDATED = '2026-11-06';
 
 export const seoGeoServices = [
   {
