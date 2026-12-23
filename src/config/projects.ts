@@ -21,6 +21,34 @@ export const projectsConfig = {
       gallery: ["/assets/images/projects/cinezeph-detail.png"]
     },
     {
+      title: "RE.CONNECT2027 — Événement",
+      description:
+        "Site de l'événement RE.CONNECT2027 organisé par NKWEL SARL : 4 jours d'ateliers, de rencontres B2B et de networking à Yaoundé (24–27 février 2027).",
+      href: "https://reconnect2027.com/",
+      imageUrl: "/assets/images/projects/reconnect2027.png"
+    },
+    {
+      title: "MUA-TUM — Livraison de colis",
+      description:
+        "Site de MUA-TUM, service de livraison de colis en ville : deux applications, une pour les clients et une pour les livreurs professionnels.",
+      href: "https://mua-tum.com/",
+      imageUrl: "/assets/images/projects/mua-tum.png"
+    },
+    {
+      title: "The ARCHV Project — Maquette",
+      description:
+        "Maquette de boutique de mode (sacs, souliers, vêtements) : collections par marques, panier et mise en scène éditoriale.",
+      href: "https://aroldjoutsop.github.io/archv-maquette/",
+      imageUrl: "/assets/images/projects/archv.png"
+    },
+    {
+      title: "Centre Médical Sainte Bernadette — Maquette",
+      description:
+        "Maquette du site d'un centre médical de Yaoundé ouvert 24h/24 : services, prise de rendez-vous, visite virtuelle 3D et soins à domicile.",
+      href: "https://aroldjoutsop.github.io/sainte-bernadette-maquette/",
+      imageUrl: "/assets/images/projects/sainte-bernadette.png"
+    },
+    {
       title: "VotezPCO — Vote en ligne",
       description:
         "Système de vote en ligne transparent et sécurisé pour les élections du PCO, réalisé avec le comité d'étudiants de l'Université Alassane Ouattara (Côte d'Ivoire).",

@@ -135,6 +135,10 @@ export const en: Dictionary = {
     items: [
       { title: "Postora — Social media SaaS", description: "Social media management SaaS for community & social managers: multi-network publishing (Instagram, TikTok, LinkedIn, X…), analytics, AI recommendations and growth strategies." },
       { title: "Cinezeph — Streaming", description: "Movie and TV streaming platform, in active development: category-based catalogue, auto-playing trailers, continue watching, personal watchlist and live channels." },
+      { title: "RE.CONNECT2027 — Event", description: "Website for RE.CONNECT2027, organised by NKWEL SARL: 4 days of workshops, B2B meetings and networking at the National Museum Garden in Yaoundé (February 24–27, 2027), with programme, speakers and registration." },
+      { title: "MUA-TUM — Parcel delivery", description: "Website for MUA-TUM, an urban parcel delivery service connecting customers, merchants and couriers: two apps, one for customers and one for professional couriers." },
+      { title: "The ARCHV Project — Mockup", description: "Fashion store mockup (bags, shoes, clothing and accessories): brand collections, cart and animated editorial presentation." },
+      { title: "Sainte Bernadette Medical Centre — Mockup", description: "Website mockup for a 24/7 medical centre in Yaoundé: medical services, appointment booking, 3D virtual tour, health tips and home care." },
       { title: "VotezPCO — Online voting", description: "Transparent and secure online voting system for the PCO elections, built with the student committee of Université Alassane Ouattara (Ivory Coast)." },
       { title: "Bal UAO — Online voting", description: "Voting platform for the King & Queen of the Ball election at Université Alassane Ouattara: Mobile Money payment, secure voting and live results." },
       { title: "Folio E-School", description: "Language-learning platform (English, French, German, Turkish) with native experts — iOS/Android apps and a web version, on a microservices architecture." },
