@@ -15,7 +15,7 @@ export const projectsConfig = {
     {
       title: "AD Guardrails — Plugin Claude Code",
       description:
-        "Plugin public pour Claude Code que j'ai conçu : il applique automatiquement des règles de sécurité, d'architecture et de performance à chaque session, avec un audit avant chaque git push.",
+        "Plugin open source pour Claude Code que j'ai conçu : il applique automatiquement des règles de sécurité, d'architecture et de performance à chaque session, avec un audit avant chaque git push.",
       href: "https://github.com/aroldjoutsop/ad-guardrails",
       imageUrl: "/assets/images/projects/ad-guardrails.webp"
     },

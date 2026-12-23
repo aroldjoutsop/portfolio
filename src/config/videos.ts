@@ -28,8 +28,8 @@ export const videoRows = [
       ['NKWEL, la marketplace numérique', 'Spot publicitaire de la marketplace NKWEL, animé avec Remotion.'],
       ['NKWEL, the digital marketplace', 'Advertising spot for the NKWEL marketplace, animated with Remotion.']),
     video('presentation-ad-guardrails', 1280, 720, 69,
-      ['AD Guardrails, le plugin en une minute', 'Vidéo de présentation sous-titrée de mon plugin pour Claude Code, animée avec Remotion.'],
-      ['AD Guardrails, the plugin in one minute', 'Subtitled video presenting my Claude Code plugin, animated with Remotion (in French).']),
+      ['AD Guardrails, le plugin en une minute', 'Vidéo de présentation sous-titrée de mon plugin open source pour Claude Code, animée avec Remotion.'],
+      ['AD Guardrails, the plugin in one minute', 'Subtitled video presenting my open-source Claude Code plugin, animated with Remotion (in French).']),
   ],
 ];
 

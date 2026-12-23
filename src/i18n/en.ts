@@ -150,7 +150,7 @@ export const en: Dictionary = {
       "A selection of projects I've worked on — from online voting systems to e-learning platforms, e-commerce mobile apps and government projects.",
     items: [
       { title: "Postora — Social media SaaS", description: "Social media management SaaS for community & social managers: multi-network publishing (Instagram, TikTok, LinkedIn, X…), analytics, AI recommendations and growth strategies." },
-      { title: "AD Guardrails — Claude Code plugin", description: "Public Claude Code plugin I built: it automatically applies security, architecture and performance rules in every session, with an audit before each git push." },
+      { title: "AD Guardrails — Claude Code plugin", description: "Open-source Claude Code plugin I built: it automatically applies security, architecture and performance rules in every session, with an audit before each git push." },
       { title: "Cinezeph — Streaming", description: "Movie and TV streaming platform, in active development: category-based catalogue, auto-playing trailers, continue watching, personal watchlist and live channels." },
       { title: "RE.CONNECT2027 — Event", description: "Website for RE.CONNECT2027, organised by NKWEL SARL: 4 days of workshops, B2B meetings and networking at the National Museum Garden in Yaoundé (February 24–27, 2027), with programme, speakers and registration." },
       { title: "MUA-TUM — Parcel delivery", description: "Website for MUA-TUM, an urban parcel delivery service connecting customers, merchants and couriers: two apps, one for customers and one for professional couriers." },
