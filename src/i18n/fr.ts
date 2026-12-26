@@ -165,6 +165,7 @@ export const fr = {
       { title: "Foliotsa — Travel & Education", description: "Site de l'agence Folio Travel & Education Services, qui accompagne les étudiants africains pour leurs études à l'étranger." },
       { title: "Folio Disticaret Limited", description: "Site vitrine d'une entreprise du secteur agricole (matériel et tracteurs)." },
       { title: "Sapéa — Maquette", description: "Maquette d'une place de marché de vêtements d'occasion : recherche et catalogue par rayon, style et prix, boutiques, panier, espace vendeur et version application." },
+      { title: "Nuralya Conciergerie — Maquette", description: "Maquette du site d'une conciergerie privée à Marrakech : tables, villas, chauffeurs, bien-être et escapades, avec un carnet pour composer son séjour." },
       { title: "The ARCHV Project — Maquette", description: "Maquette de boutique de mode (sacs, souliers, vêtements et accessoires) : collections par marques, panier et mise en scène éditoriale animée." },
       { title: "Centre Médical Sainte Bernadette — Maquette", description: "Maquette du site d'un centre médical de Yaoundé ouvert 24h/24 : services médicaux, prise de rendez-vous, visite virtuelle 3D, conseils santé et soins à domicile." },
     ],

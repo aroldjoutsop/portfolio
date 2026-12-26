@@ -24,8 +24,10 @@ export default function VisualsContent() {
         </Reveal>
 
         <h3 className="mt-14 text-2xl font-medium text-neutral-900 dark:text-white">{t.visuals.videosTitle}</h3>
+        {/* Small screens: one dense grid, so vertical videos pair up across rows. */}
+        <div className="mt-6 grid grid-flow-dense grid-cols-2 gap-4 sm:gap-6 lg:flex lg:flex-col">
         {videoRows.map((row, rowIndex) => (
-          <div key={rowIndex} className="mt-6 grid grid-cols-2 gap-4 sm:gap-6 lg:flex">
+          <div key={rowIndex} className="contents lg:flex lg:gap-6">
             {row.map((video) => (
               // Growing by aspect ratio gives every video of a row the same height.
               <figure
@@ -53,6 +55,7 @@ export default function VisualsContent() {
             ))}
           </div>
         ))}
+        </div>
 
         <h3 className="mt-14 text-2xl font-medium text-neutral-900 dark:text-white">{t.visuals.postersTitle}</h3>
         {/* Columns keep each poster at its own ratio, uncropped. Click opens it full size. */}

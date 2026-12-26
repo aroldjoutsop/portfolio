@@ -128,6 +128,13 @@ export const projectsConfig = {
       imageUrl: "/assets/images/projects/sapea.webp"
     },
     {
+      title: "Nuralya Conciergerie — Maquette",
+      description:
+        "Maquette du site d'une conciergerie privée à Marrakech : tables, villas, chauffeurs, bien-être et escapades, avec un carnet pour composer son séjour.",
+      href: "https://aroldjoutsop.github.io/nuralya-maquette/",
+      imageUrl: "/assets/images/projects/nuralya.webp"
+    },
+    {
       title: "The ARCHV Project — Maquette",
       description:
         "Maquette de boutique de mode (sacs, souliers, vêtements) : collections par marques, panier et mise en scène éditoriale.",
