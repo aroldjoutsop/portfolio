@@ -121,6 +121,13 @@ export const projectsConfig = {
       imageUrl: "/assets/images/projects/folio-disticaret.webp"
     },
     {
+      title: "Sapéa — Maquette",
+      description:
+        "Maquette d'une place de marché de vêtements d'occasion : recherche et catalogue par rayon, style et prix, boutiques, panier, espace vendeur et version application.",
+      href: "https://aroldjoutsop.github.io/sapea-maquette/",
+      imageUrl: "/assets/images/projects/sapea.webp"
+    },
+    {
       title: "The ARCHV Project — Maquette",
       description:
         "Maquette de boutique de mode (sacs, souliers, vêtements) : collections par marques, panier et mise en scène éditoriale.",

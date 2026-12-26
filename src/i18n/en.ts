@@ -164,6 +164,7 @@ export const en: Dictionary = {
       { title: "Sayes Performance", description: "Management platform for a gym dedicated to training professional athletes (football, etc.), in collaboration with Turkish partners." },
       { title: "Foliotsa — Travel & Education", description: "Website for Folio Travel & Education Services, an agency guiding African students for their studies abroad." },
       { title: "Folio Disticaret Limited", description: "Showcase website for a company in the agricultural sector (equipment and tractors)." },
+      { title: "Sapéa — Mockup", description: "Mockup of a second-hand clothing marketplace: search and catalogue by department, style and price, shops, cart, seller area and app version." },
       { title: "The ARCHV Project — Mockup", description: "Fashion store mockup (bags, shoes, clothing and accessories): brand collections, cart and animated editorial presentation." },
       { title: "Sainte Bernadette Medical Centre — Mockup", description: "Website mockup for a 24/7 medical centre in Yaoundé: medical services, appointment booking, 3D virtual tour, health tips and home care." },
     ],
